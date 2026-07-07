@@ -1,0 +1,46 @@
+.loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  pointer-events: all;
+}
+
+.hidden-overlay {
+  display: none;
+}
+
+.loading-content {
+  text-align: center;
+  color: var(--text-main, #f8fafc);
+}
+
+.loading-spinner {
+  font-size: 48px;
+  color: var(--btn-text, #2563eb);
+  animation: spin 1s linear infinite;
+  margin-bottom: 16px;
+}
+
+.loading-content p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}

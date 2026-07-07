@@ -1,0 +1,28 @@
+.repo-details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100vh;
+  padding: 40px 20px;
+}
+
+.repo-details p {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+  text-align: left;
+}
+.repo-details .back-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  margin-bottom: 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.repo-details .label {
+  font-weight: bold;
+  margin-right: 4px;
+}
