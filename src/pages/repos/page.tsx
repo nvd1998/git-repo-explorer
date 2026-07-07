@@ -4,7 +4,7 @@ import '../../assets/css/Repos.css'
 import RepoCard from '../../components/repo/RepoCard'
 import usePagination from '../../hooks/usePagination'
 import Pagination from '../../components/common/Pagination'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { fetchRepos } from '../../store/github/githubSlice'
 import { FaArrowLeft } from 'react-icons/fa'
 import SearchBar from '../../components/repo/SearchBar'
@@ -17,7 +17,6 @@ export default function ReposPage() {
     (state) => state.github
   )
   const pagination = usePagination(total)
-  const isFirstLoad = useRef(true)
   const [searchValue, setSearchValue] = useState('')
 
   const goBack = () => {
@@ -33,11 +32,6 @@ export default function ReposPage() {
 
   useEffect(() => {
     if (!username) {
-      return
-    }
-
-    if (isFirstLoad.current) {
-      isFirstLoad.current = false
       return
     }
 
